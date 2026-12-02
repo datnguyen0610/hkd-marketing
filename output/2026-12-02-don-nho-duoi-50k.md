@@ -17,7 +17,7 @@ Quy ước: **[SỐ]** = lấy từ công cụ. **[ƯỚC]** = em tự tính t�
 ### 2.1 MBMT – bài Ca đong (01–25/11) [SỐ trừ cột ghi ƯỚC]
 | Phân loại | Số đơn | DT/đơn | Phí sàn % | Biên trước QC | ROAS hòa vốn | Lãi/đơn sau QC [ƯỚC]* | Tồn 02/12 |
 |---|---|---|---|---|---|---|---|
-| Ca đong 50ml | 376 | 14.969 | 42,1% | 21,8% | 4,59 | ~400đ | 0 |
+| Ca đong 50ml | 376 | 14.969 | 42,1% | 21,8% (chưa kiểm giá vốn) | 4,59 (chưa kiểm) | ~400đ (chưa kiểm) | 0 |
 | Phễu đong 100ml | 100 | 17.196 | 38,9% | 34,8% | 2,87 | ~2.700đ | 0 |
 | Ca đong 100ml | 410 | 18.232 | 39,2% | 38,7% | 2,58 | ~3.600đ | 497 (18,6 ngày) |
 | Ca đong 250ml | 320 | 26.956 | 34,6% | 40,7% | 2,46 | ~5.800đ | 79 (4,1 ngày) |
@@ -88,4 +88,4 @@ Quy tắc đề xuất (GIẢ THUYẾT, chưa thành luật): **phân loại có
 2. **Định nghĩa con số 61–63% và 43%**: doanh thu và phí tính thế nào (trước hay sau voucher, có gồm phí ship không).
 3. **Kiểm giá vốn PC-CD50-KN**: khoảng 3.430đ/cái, cao hơn PC-CD100-KN (khoảng 2.400đ/cái).
 4. **Chi phí carton và đóng gói trung bình mỗi đơn**, để tính lãi thật của đơn nhỏ.
-5. **Ngày 24/11**: MBMT chỉ có 13 đơn và NDG 8 đơn, trong khi các ngày khác 150–480 đơn. Thiếu dữ liệu hay shop bị dừng?
+5. ~~Ngày 24/11~~ Đã có trả lời (Điều phối, 02/12): không thiếu dữ liệu. lai_lo_theo_ngay gom đơn thành công theo NGÀY GIAO, và trạng thái giao ngày 24/11 cập nhật trễ nên dồn sang 25–26/11. Khi so theo ngày, dùng cửa sổ ≥ 3 ngày.
