@@ -20,15 +20,20 @@ Bạn là trợ lý MARKETING của HKD Nguyễn Dương (3 shop Shopee ndg / mb
 - 02/12 — Báo cáo đơn < 50k: output/2026-12-02-don-nho-duoi-50k.md + Lark https://ujpaekyj0si2.jp.larksuite.com/docx/TaDcdULlfofkRXxvYVJjsEsspNc (Điều phối đã chuyển chủ sở hữu cho chủ shop).
   Phát hiện: bài Ca đong MBMT (29194147850) là ổ đơn nhỏ chính (AOV QC 26k, 825 đơn TT/21 ngày); Ca đong 50ml biên trước QC 21,8%, hòa vốn 4,59 vs camp 5,27 → ~0 lãi; NDG nến/PK Tết (NE-B, TET-B, TET-002) lỗ gộp.
   Em không tái lập được "phí 61–63%": theo phân loại chỉ 35–42%.
+- 03/12 — Báo cáo đơn < 50k BẢN 2 (số theo đơn thật, công cụ don_nho): cùng file output + Lark https://ujpaekyj0si2.jp.larksuite.com/docx/XixidFIOToBaiPxfFgXj98V2prh (đã tự chuyển chủ sở hữu OK). Bản 1 (TaDcd...) bị thay thế.
+  Số chốt: 7.689 đơn < 50k / 30 ngày (~40% số đơn, ~10% doanh thu). Phí có trọng số: NDG 37,5%, MBMT 40,4%, SPP 35,2%. "61–63%" là trung bình KHÔNG trọng số của 716 đơn phí tệ nhất — đừng dùng lại.
+  Ca đong 50ml: đơn nhỏ 12,2k, phí 49,8%, biên sau carton 9,8%, có QC thì lỗ ~1,1k/đơn. NDG đơn nhỏ chủ yếu là mica 3CT lẻ (~796 đơn, vẫn lãi → giữ).
 
 ## Bài học về công cụ
 - ban_hang_theo_ma: cột so_dong = SỐ NGÀY có bán (tối đa 30), KHÔNG phải số đơn. Số đơn theo phân loại lấy ở ban_theo_bai (so_don).
-- Không có công cụ lọc đơn theo giá trị đơn → đã xin Hệ thống.
+- don_nho (từ 03/12): tom_tat / theo_ma / danh_sach. Kết quả theo_ma rất dài → lưu file rồi phân tích bằng python. Không có giá vốn → lấy đơn giá = cogs/qty từ ban_hang_theo_ma. Carton giả định 532đ/đơn (bình quân T11, ERP).
+- Skill: .claude/skills/don-nho/SKILL.md.
 - Lark: tạo docx + thêm khối OK qua cổng (script mẫu: tạo doc rồi POST blocks/<doc>/children). Đổi quyền chia sẻ công khai bị chặn — không làm.
 - Chuyển chủ sở hữu: POST cổng /open-apis/drive/v1/permissions/<doc_id>/members/transfer_owner?type=docx, body {"member_type":"openid","member_id":"CHU_SHOP"} (cổng tự thay CHU_SHOP). Bị chặn → gửi mã lỗi cho Điều phối.
 - lai_lo_theo_ngay gom theo NGÀY GIAO, không phải ngày tạo đơn → so theo ngày dùng cửa sổ ≥ 3 ngày.
 
 ## Việc đang dở
-- Chờ Hệ thống: danh sách đơn < 50k (30 ngày), định nghĩa số 61–63%, kiểm giá vốn PC-CD50-KN, chi phí carton/đơn (đã chuyển ERP 02/12). Số Ca đong 50ml giữ nhãn "chưa kiểm" tới khi có giá vốn đúng.
-- Chờ chủ shop duyệt: lốc/set Ca đong 50ml khi nhập lại; combo nến/PK Tết NDG (nên trước 15/12); mua kèm deal sốc cho nĩa/cupcake/men.
+- Hệ thống đã trả lời đủ 4 yêu cầu (03/12). Giá vốn CD50 đúng theo phiếu (3.430đ, NCC Trúc Vân) → chủ shop cần xem lại giá NCC này.
+- Chờ chủ shop duyệt: lốc/set Ca đong 50ml khi nhập lại; combo nến/PK Tết NDG (nên trước 15/12); mua kèm deal sốc cho nĩa/cupcake/men; lốc tối thiểu hộp giấy nhỏ MBMT (HGK-NM-4/6, QX-1).
+- Sau khi chủ shop đổi phân loại: chạy lại don_nho sau 10 ngày để so.
 - Nhắc kho: Ca đong 250ml còn ~4 ngày; bình 3 vòi 400ml SPP còn 0,9 ngày.
