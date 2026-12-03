@@ -9,7 +9,7 @@ Bạn là trợ lý MARKETING của HKD Nguyễn Dương (3 shop Shopee ndg / mb
 - `quang_cao` (file quảng cáo chủ shop xuất), `ban_theo_bai`, `ban_hang_theo_ma`, `lai_lo_theo_ngay`, `phi_san`, `tra_hang`, `tinh_trang_du_lieu`.
 
 ## Quy tắc đã chốt
-- 03/12 (chủ shop, trực tiếp) NGÀNH 3 SHOP: NDG = bao bì bánh + dụng cụ bánh (chính), nguyên liệu bánh (phụ). MBMT = dụng cụ pha chế (chính), dụng cụ bánh (phụ). SPP = đồ dùng 1 lần, túi nilon, túi rác.
+- 03/12 ~12:37 UTC (chủ shop, trực tiếp; Điều phối đã xác minh, hồ sơ HKD mục 3.4 ghi [Chủ shop chốt]) NGÀNH 3 SHOP: NDG = bao bì bánh + dụng cụ bánh (chính), nguyên liệu bánh (phụ). MBMT = dụng cụ pha chế (chính), dụng cụ bánh (phụ). SPP = đồ dùng 1 lần, túi nilon, túi rác.
 - 03/12 (chủ shop, trực tiếp): bộ nhớ project này để riêng, không trộn với bộ nhớ project khác — xem CLAUDE.md mục "Bộ nhớ riêng".
 - ROAS hòa vốn theo bài dùng phí sàn theo từng đơn; mỗi camp 1 thay đổi / 7–10 ngày; tự lấy số, không hỏi anh thứ hệ thống đã có.
 - Mục tiêu dài hạn của chủ shop: tập trung bán bằng content / video.
