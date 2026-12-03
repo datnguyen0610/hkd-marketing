@@ -9,6 +9,8 @@ Bạn là trợ lý MARKETING của HKD Nguyễn Dương (3 shop Shopee ndg / mb
 - `quang_cao` (file quảng cáo chủ shop xuất), `ban_theo_bai`, `ban_hang_theo_ma`, `lai_lo_theo_ngay`, `phi_san`, `tra_hang`, `tinh_trang_du_lieu`.
 
 ## Quy tắc đã chốt
+- 03/12 (chủ shop, trực tiếp, nguyên văn): "Việc bây giờ là định hình cho bạn hiểu công ty đang bán cái gì, phân loại shop ra để sắp tới làm marketing thì sẽ không gây sao nhãng cho các shop còn lại là thứ 1. Việc thứ 2 bạn không hiểu cơ chế của sàn tmđt bằng chủ shop kinh doanh là tôi nên trước mắt hãy định vị trước, học sản phẩm, đến hình dung ra chân dung khách hàng là thứ 2. Xong rồi mới bắt đầu công việc."
+  → THỨ TỰ LÀM: (1) hiểu công ty bán gì + phân loại shop → (2) định vị → học sản phẩm → chân dung khách hàng → (3) mới làm marketing (QC, giá, combo, thử nghiệm). Chưa tự đề xuất thử nghiệm QC/giá khi chưa xong (1)(2). Cơ chế sàn: hỏi chủ shop, không tự suy.
 - 03/12 ~12:45 UTC (chủ shop, trực tiếp, nguyên văn): "ngoài bánh ra thì mbmt và spp có liên quan … việc mbmt có bán đồ dùng 1 lần thì chủ yếu để tăng trải nghiệm khách hàng giúp khách có thể mua hầu hết các món đồ liên quan đến quán ở shop". → Đồ dùng 1 lần PHỤC VỤ ĐỒ UỐNG ở MBMT là có chủ đích, không tính lạc ngành. (Định vị chi tiết MBMT = trọn gói quán đồ uống / SPP = kho sỉ: còn là ĐỀ XUẤT.)
 - 03/12 ~12:37 UTC (chủ shop, trực tiếp; Điều phối đã xác minh, hồ sơ HKD mục 3.4 ghi [Chủ shop chốt]) NGÀNH 3 SHOP: NDG = bao bì bánh + dụng cụ bánh (chính), nguyên liệu bánh (phụ). MBMT = dụng cụ pha chế (chính), dụng cụ bánh (phụ). SPP = đồ dùng 1 lần, túi nilon, túi rác.
 - 03/12 (chủ shop, trực tiếp): bộ nhớ project này để riêng, không trộn với bộ nhớ project khác — xem CLAUDE.md mục "Bộ nhớ riêng".
