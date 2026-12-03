@@ -46,6 +46,7 @@ Bạn là trợ lý MARKETING của HKD Nguyễn Dương (3 shop Shopee ndg / mb
 ## Việc đang dở
 - Hệ thống đã trả lời đủ 4 yêu cầu (03/12). Giá vốn CD50 đúng theo phiếu (3.430đ, NCC Trúc Vân) → chủ shop cần xem lại giá NCC này.
 - Chờ chủ shop duyệt: lốc/set Ca đong 50ml khi nhập lại; combo nến/PK Tết NDG (nên trước 15/12); mua kèm deal sốc cho nĩa/cupcake/men; lốc tối thiểu hộp giấy nhỏ MBMT (HGK-NM-4/6, QX-1).
+- Phiếu #8 (đang làm): đề xuất phân ngành 3 shop. Theo Điều phối 03/12, chủ shop chốt mỗi shop phân rõ ngành, phân tích theo HÀNG BÁN (không gán khách mục tiêu). Mặc định theo doanh thu: NDG = bao bì bánh, MBMT = pha chế, SPP = đồ dùng 1 lần + túi nilon. Ví dụ: MBMT ~31% doanh thu là bao bì bánh; SPP 6,3% là pha chế. Cần: (1) ngành từng shop kèm lý do bằng số; (2) danh sách mã bán chéo theo danh mục Nhanh, với doanh thu/lãi 30 ngày, đề xuất chuyển / ngừng / giữ. Trả bằng phiếu ket_qua + Lark. Đang chờ phiếu #10 (xin đường đọc danh mục, vì ho_so_hkd chưa hiện ở phiên này).
 - Phiếu #4: công cụ `ho_so_hkd` chưa hiện trong phiên 03/12 (cần kết nối lại connector) → phiên sau đọc rồi đổi #4 sang xong.
 - Phiếu #2 (mở, không gấp): rà quy-tac-quang-cao.md, kien-thuc-shopee-ads.md, gia-thuyet-thu-nghiem.md + skill chan-doan-pheu, danh-gia-chien-dich của Trợ lý HKD so với bộ nhớ này; báo chỗ lệch qua phiếu trả lời (xin nội dung file khi làm).
 - Sau khi chủ shop đổi phân loại: chạy lại don_nho sau 10 ngày để so.
