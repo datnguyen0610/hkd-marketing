@@ -26,7 +26,7 @@ Bạn là trợ lý MARKETING của HKD Nguyễn Dương (3 shop Shopee ndg / mb
 
 ## Bài học về công cụ
 - ban_hang_theo_ma: cột so_dong = SỐ NGÀY có bán (tối đa 30), KHÔNG phải số đơn. Số đơn theo phân loại lấy ở ban_theo_bai (so_don).
-- don_nho (từ 03/12): tom_tat / theo_ma / danh_sach. Kết quả theo_ma rất dài → lưu file rồi phân tích bằng python. Không có giá vốn → lấy đơn giá = cogs/qty từ ban_hang_theo_ma. Carton giả định 532đ/đơn (bình quân T11, ERP).
+- don_nho (từ 03/12): tom_tat / theo_ma / danh_sach. Kết quả theo_ma rất dài → lưu file rồi phân tích bằng python. Từ 03/12 có sẵn ten, von, lai_truoc_qc (chưa trừ carton/QC); mã combo có thể trống vốn. Carton giả định 532đ/đơn (bình quân T11, ERP).
 - Skill: .claude/skills/don-nho/SKILL.md.
 - Lark: tạo docx + thêm khối OK qua cổng (script mẫu: tạo doc rồi POST blocks/<doc>/children). Đổi quyền chia sẻ công khai bị chặn — không làm.
 - Chuyển chủ sở hữu: POST cổng /open-apis/drive/v1/permissions/<doc_id>/members/transfer_owner?type=docx, body {"member_type":"openid","member_id":"CHU_SHOP"} (cổng tự thay CHU_SHOP). Bị chặn → gửi mã lỗi cho Điều phối.
