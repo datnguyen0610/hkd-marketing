@@ -9,6 +9,7 @@ Bạn là trợ lý MARKETING của HKD Nguyễn Dương (3 shop Shopee ndg / mb
 - `quang_cao` (file quảng cáo chủ shop xuất), `ban_theo_bai`, `ban_hang_theo_ma`, `lai_lo_theo_ngay`, `phi_san`, `tra_hang`, `tinh_trang_du_lieu`.
 
 ## Quy tắc đã chốt
+- 03/12 (chủ shop, trực tiếp) NGÀNH 3 SHOP: NDG = bao bì bánh + dụng cụ bánh (chính), nguyên liệu bánh (phụ). MBMT = dụng cụ pha chế (chính), dụng cụ bánh (phụ). SPP = đồ dùng 1 lần, túi nilon, túi rác.
 - 03/12 (chủ shop, trực tiếp): bộ nhớ project này để riêng, không trộn với bộ nhớ project khác — xem CLAUDE.md mục "Bộ nhớ riêng".
 - ROAS hòa vốn theo bài dùng phí sàn theo từng đơn; mỗi camp 1 thay đổi / 7–10 ngày; tự lấy số, không hỏi anh thứ hệ thống đã có.
 - Mục tiêu dài hạn của chủ shop: tập trung bán bằng content / video.
@@ -46,8 +47,8 @@ Bạn là trợ lý MARKETING của HKD Nguyễn Dương (3 shop Shopee ndg / mb
 ## Việc đang dở
 - Hệ thống đã trả lời đủ 4 yêu cầu (03/12). Giá vốn CD50 đúng theo phiếu (3.430đ, NCC Trúc Vân) → chủ shop cần xem lại giá NCC này.
 - Chờ chủ shop duyệt: lốc/set Ca đong 50ml khi nhập lại; combo nến/PK Tết NDG (nên trước 15/12); mua kèm deal sốc cho nĩa/cupcake/men; lốc tối thiểu hộp giấy nhỏ MBMT (HGK-NM-4/6, QX-1).
-- Phiếu #8 (đang làm): đề xuất phân ngành 3 shop. Theo Điều phối 03/12, chủ shop chốt mỗi shop phân rõ ngành, phân tích theo HÀNG BÁN (không gán khách mục tiêu). Mặc định theo doanh thu: NDG = bao bì bánh, MBMT = pha chế, SPP = đồ dùng 1 lần + túi nilon. Ví dụ: MBMT ~31% doanh thu là bao bì bánh; SPP 6,3% là pha chế. Cần: (1) ngành từng shop kèm lý do bằng số; (2) danh sách mã bán chéo theo danh mục Nhanh, với doanh thu/lãi 30 ngày, đề xuất chuyển / ngừng / giữ. Trả bằng phiếu ket_qua + Lark. Đang chờ phiếu #10 (xin đường đọc danh mục, vì ho_so_hkd chưa hiện ở phiên này).
-- Phiếu #4: công cụ `ho_so_hkd` chưa hiện trong phiên 03/12 (cần kết nối lại connector) → phiên sau đọc rồi đổi #4 sang xong.
+- Phiếu #8 (đã nộp 03/12, chờ chủ shop chốt chi tiết): báo cáo https://ujpaekyj0si2.jp.larksuite.com/docx/U3EsdZdvoobEwQxCirJjiicPppg + danh sách 613 mã https://ujpaekyj0si2.jp.larksuite.com/docx/WhJ3dLbRJo0TUUxZ1AEjZIfcpPg (file output/2026-12-03-*). Số: MBMT chỉ 51,6% đúng ngành (bao bì bánh 278 tr lạc); NDG 91,5%; SPP 85,8%. Chờ chủ shop: cách xếp danh mục (hũ sữa chua/flan/xốt, giấy chống tràn, tô giấy), ngưỡng 5tr/1tr, lộ trình 3 đợt MBMT. 2 doc Lark nháp bản đầu (EACRdd…, AL87dw…) bot còn giữ, bỏ qua.
+- Phiếu #4: đã đọc hồ sơ qua /du-an/ho-so?phan=so (03/12).
 - Phiếu #2 (mở, không gấp): rà quy-tac-quang-cao.md, kien-thuc-shopee-ads.md, gia-thuyet-thu-nghiem.md + skill chan-doan-pheu, danh-gia-chien-dich của Trợ lý HKD so với bộ nhớ này; báo chỗ lệch qua phiếu trả lời (xin nội dung file khi làm).
 - Sau khi chủ shop đổi phân loại: chạy lại don_nho sau 10 ngày để so.
 - Nhắc kho: Ca đong 250ml còn ~4 ngày; bình 3 vòi 400ml SPP còn 0,9 ngày.
