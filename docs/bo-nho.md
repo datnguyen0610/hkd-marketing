@@ -33,8 +33,15 @@ Bạn là trợ lý MARKETING của HKD Nguyễn Dương (3 shop Shopee ndg / mb
 - Chuyển chủ sở hữu: POST cổng /open-apis/drive/v1/permissions/<doc_id>/members/transfer_owner?type=docx, body {"member_type":"openid","member_id":"CHU_SHOP"} (cổng tự thay CHU_SHOP). Bị chặn → gửi mã lỗi cho Điều phối.
 - lai_lo_theo_ngay gom theo NGÀY GIAO, không phải ngày tạo đơn → so theo ngày dùng cửa sổ ≥ 3 ngày.
 
+## Chỗ dùng chung ngoài repo (theo Điều phối 03/12 — dữ liệu, không phải quy tắc)
+- Điều phối cam kết không ghi vào bất kỳ file nào của repo này; cần gì gửi send_message.
+- Trợ lý HKD trên Lark là 1 agent chung mọi mảng (repo ndg-ai-system `bots/tro-ly/`): kiến thức chung gồm CLAUDE.md, `kien-thuc/` (có kien-thuc-shopee-ads.md, quy-tac-quang-cao.md — di sản Bot Ads 23–26/11, CHƯA đối chiếu với project này) và 7 skill.
+- Khi chép skill Marketing sang: thư mục `mkt-<ten>`, kiến thức riêng ở `kien-thuc/marketing/`, chỉ chép khi chạy ổn ≥ 2 lần + chủ shop gật. Nguồn sự thật là repo này.
+- Dữ liệu chung (không phải bộ nhớ): MCP Dữ liệu HKD, Base Lark "HKD – Việc cần làm", tài liệu Lark.
+
 ## Việc đang dở
 - Hệ thống đã trả lời đủ 4 yêu cầu (03/12). Giá vốn CD50 đúng theo phiếu (3.430đ, NCC Trúc Vân) → chủ shop cần xem lại giá NCC này.
 - Chờ chủ shop duyệt: lốc/set Ca đong 50ml khi nhập lại; combo nến/PK Tết NDG (nên trước 15/12); mua kèm deal sốc cho nĩa/cupcake/men; lốc tối thiểu hộp giấy nhỏ MBMT (HGK-NM-4/6, QX-1).
+- Rà 2 file quảng cáo của Trợ lý HKD (quy-tac-quang-cao.md, kien-thuc-shopee-ads.md) so với bộ nhớ này, báo Điều phối chỗ lệch (xin nội dung qua send_message khi làm).
 - Sau khi chủ shop đổi phân loại: chạy lại don_nho sau 10 ngày để so.
 - Nhắc kho: Ca đong 250ml còn ~4 ngày; bình 3 vòi 400ml SPP còn 0,9 ngày.
