@@ -39,9 +39,11 @@ Bạn là trợ lý MARKETING của HKD Nguyễn Dương (3 shop Shopee ndg / mb
 - Khi chép skill Marketing sang: thư mục `mkt-<ten>`, kiến thức riêng ở `kien-thuc/marketing/`, chỉ chép khi chạy ổn ≥ 2 lần + chủ shop gật. Nguồn sự thật là repo này.
 - Dữ liệu chung (không phải bộ nhớ): MCP Dữ liệu HKD, Base Lark "HKD – Việc cần làm", tài liệu Lark.
 
+- Sổ điều phối (theo Điều phối 03/12, commit 8bee18b bên họ): phiếu việc giữa các agent, bền qua khởi động lại phiên — cách dùng xem CLAUDE.md.
+
 ## Việc đang dở
 - Hệ thống đã trả lời đủ 4 yêu cầu (03/12). Giá vốn CD50 đúng theo phiếu (3.430đ, NCC Trúc Vân) → chủ shop cần xem lại giá NCC này.
 - Chờ chủ shop duyệt: lốc/set Ca đong 50ml khi nhập lại; combo nến/PK Tết NDG (nên trước 15/12); mua kèm deal sốc cho nĩa/cupcake/men; lốc tối thiểu hộp giấy nhỏ MBMT (HGK-NM-4/6, QX-1).
-- Rà 2 file quảng cáo của Trợ lý HKD (quy-tac-quang-cao.md, kien-thuc-shopee-ads.md) so với bộ nhớ này, báo Điều phối chỗ lệch (xin nội dung qua send_message khi làm).
+- Phiếu #2 (mở, không gấp): rà quy-tac-quang-cao.md, kien-thuc-shopee-ads.md, gia-thuyet-thu-nghiem.md + skill chan-doan-pheu, danh-gia-chien-dich của Trợ lý HKD so với bộ nhớ này; báo chỗ lệch qua phiếu trả lời (xin nội dung file khi làm).
 - Sau khi chủ shop đổi phân loại: chạy lại don_nho sau 10 ngày để so.
 - Nhắc kho: Ca đong 250ml còn ~4 ngày; bình 3 vòi 400ml SPP còn 0,9 ngày.
