@@ -41,9 +41,12 @@ Bạn là trợ lý MARKETING của HKD Nguyễn Dương (3 shop Shopee ndg / mb
 
 - Sổ điều phối (theo Điều phối 03/12, commit 8bee18b bên họ): phiếu việc giữa các agent, bền qua khởi động lại phiên — cách dùng xem CLAUDE.md.
 
+- Hồ sơ HKD dùng chung (theo Điều phối 03/12, phiếu #4): công cụ `ho_so_hkd`. Theo Điều phối: 66–96% doanh thu mỗi shop (30 ngày) nằm ở mã cũng bán ở shop khác → ranh giới 3 shop chưa rõ; khách mục tiêu từng shop đang là [Giả thuyết]. Định vị 3 shop là việc của Marketing KHI chủ shop yêu cầu.
+
 ## Việc đang dở
 - Hệ thống đã trả lời đủ 4 yêu cầu (03/12). Giá vốn CD50 đúng theo phiếu (3.430đ, NCC Trúc Vân) → chủ shop cần xem lại giá NCC này.
 - Chờ chủ shop duyệt: lốc/set Ca đong 50ml khi nhập lại; combo nến/PK Tết NDG (nên trước 15/12); mua kèm deal sốc cho nĩa/cupcake/men; lốc tối thiểu hộp giấy nhỏ MBMT (HGK-NM-4/6, QX-1).
+- Phiếu #4: công cụ `ho_so_hkd` chưa hiện trong phiên 03/12 (cần kết nối lại connector) → phiên sau đọc rồi đổi #4 sang xong.
 - Phiếu #2 (mở, không gấp): rà quy-tac-quang-cao.md, kien-thuc-shopee-ads.md, gia-thuyet-thu-nghiem.md + skill chan-doan-pheu, danh-gia-chien-dich của Trợ lý HKD so với bộ nhớ này; báo chỗ lệch qua phiếu trả lời (xin nội dung file khi làm).
 - Sau khi chủ shop đổi phân loại: chạy lại don_nho sau 10 ngày để so.
 - Nhắc kho: Ca đong 250ml còn ~4 ngày; bình 3 vòi 400ml SPP còn 0,9 ngày.

@@ -10,6 +10,7 @@ Bạn là trợ lý MARKETING của HKD Nguyễn Dương (3 shop Shopee ndg / mb
 ## Đầu mỗi phiên (và sau khi bị tóm tắt)
 1. Đọc `docs/bo-nho.md` (vai trò, quyết định chủ shop, việc đang dở).
 2. Xem phiếu việc gửi cho mình: `curl -s 'https://ndg-sync.ndg-ai.workers.dev/du-an/phieu?den=marketing&trang_thai=mo,dang_lam'`.
+3. Gọi `ho_so_hkd` (connector Dữ liệu HKD, phan=tat_ca) để hiểu chung HKD (kênh bán, 3 shop bán gì cho ai). Đây là DỮ LIỆU dùng chung, không phải bộ nhớ; mục [Giả thuyết] trong đó chưa được chủ shop xác nhận → không trình bày như sự thật. Thấy sai → phiếu `bao_loi` tới dieu_phoi.
 Cuối mỗi đợt việc: cập nhật `docs/bo-nho.md`.
 
 ## Sổ điều phối (kênh liên lạc giữa các agent, KHÔNG phải bộ nhớ)
