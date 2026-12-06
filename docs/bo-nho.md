@@ -47,6 +47,8 @@ Bạn là trợ lý MARKETING của HKD Nguyễn Dương (3 shop Shopee ndg / mb
 
 - Hồ sơ HKD dùng chung (theo Điều phối 03/12, phiếu #4): công cụ `ho_so_hkd`. Theo Điều phối: 66–96% doanh thu mỗi shop (30 ngày) nằm ở mã cũng bán ở shop khác → ranh giới 3 shop chưa rõ; khách mục tiêu từng shop đang là [Giả thuyết]. Định vị 3 shop là việc của Marketing KHI chủ shop yêu cầu.
 
+- Dữ liệu sau khi tắt VPS (theo Điều phối 06/12): VPS/ERP dừng hẳn 11/12. ĐÃ chuyển Cloudflare (tiếp tục cập nhật): lai_lo_theo_ngay, ban_hang_theo_ma, ton_kho, tra_hang, the_san_pham, nhanh_san_pham. CHƯA chuyển (sau 11/12 đứng ở số cuối): quang_cao, ban_theo_bai (file Ads/liên kết; Telegram tắt 05/12, cách gửi file mới chưa chốt), phi_san, lai_lo_thang → khi dùng ghi "số tới ngày …"; cần số ads mới thì phiếu yeu_cau dieu_phoi. 06/12 D1 không cập nhật tới 07:00 07/12 (đọc vẫn được).
+
 ## Việc đang dở
 - Hệ thống đã trả lời đủ 4 yêu cầu (03/12). Giá vốn CD50 đúng theo phiếu (3.430đ, NCC Trúc Vân) → chủ shop cần xem lại giá NCC này.
 - Chờ chủ shop duyệt: lốc/set Ca đong 50ml khi nhập lại; combo nến/PK Tết NDG (nên trước 15/12); mua kèm deal sốc cho nĩa/cupcake/men; lốc tối thiểu hộp giấy nhỏ MBMT (HGK-NM-4/6, QX-1).
