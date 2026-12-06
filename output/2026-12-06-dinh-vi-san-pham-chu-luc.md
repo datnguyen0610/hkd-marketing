@@ -69,7 +69,7 @@ Cách đọc:
 ### SPP
 | Nhóm sản phẩm | DT 30 ngày (% shop) | Biên | Xu hướng | Tồn | Đánh giá |
 |---|---|---|---|---|---|
-| Ly nhựa + nắp (ly vuông 700ml / 500ml, PET) | 109,9 tr (24,5%) | 21,6% | **Giảm (0,74)** | **Ly 700ml: 0,2 ngày; PET 360: 0,2 ngày** | **Chủ lực số 1 nhưng đang thiếu hàng.** Đây là lý do giảm |
+| Ly nhựa + nắp (ly vuông 700ml / 500ml, PET) | 109,9 tr (24,5%) | 21,6% | **Giảm (0,74)** | Ly 700ml: 0,2 ngày; PET 360: 0,2 ngày | **Đính chính theo chủ shop 06/12:** ly vuông bán chậm vì Uy Kiệt (UKP) đã sản xuất số lượng lớn, hàng dễ mua ngoài thị trường. Không phải ứng viên đẩy mạnh |
 | Tô giấy kraft 750/1000ml + nắp | 37,6 tr (8,4%) | **24,8%** | **Tăng (1,7)** | > 10 ngày | **Chủ lực, đang lên, lãi tốt → scale được** |
 | Hũ sữa chua sọc 120ml | 16,8 tr (3,8%) | 20,6% | Giữ (1,06) | 7,9 ngày | Giữ |
 | Hũ xốt 4oz / 2oz | 25,8 tr (5,8%) | 19–22% | 4oz tăng mạnh / 2oz sụt | 4oz: 7,6 ngày | 2oz sụt bất thường. Cần kiểm |
@@ -80,8 +80,8 @@ Cách đọc:
 1. **Ứng viên đẩy mạnh đạt cả 3 tiêu chí:**
    - NDG: hộp mica 3 chi tiết, cốc nhôm flan/tart, hộp oval XY150G.
    - MBMT: ca đong (có nắp và không nắp), bình nhựa PP đựng nước.
-   - SPP: tô giấy kraft, ly nhựa vuông 700ml (nếu đủ hàng).
-2. **Điểm nghẽn để scale là tồn kho, chưa phải quảng cáo.** Nhiều mã chủ lực còn dưới 10 ngày hàng: ly 700ml (0,2 ngày), ca đong 250ml (1,8), cốc nhôm (3–9), hộp kraft E1413 (5–9). Đẩy quảng cáo khi hàng mỏng sẽ đứt hàng.
+   - SPP: tô giấy kraft. (Ly vuông 700ml đã loại: theo chủ shop, hàng đã phổ thông do UKP sản xuất lớn.)
+2. **Điểm nghẽn để scale là tồn kho, chưa phải quảng cáo.** Nhiều mã chủ lực còn dưới 10 ngày hàng: ca đong 250ml (1,8), cốc nhôm (3–9), hộp kraft E1413 (5–9). Đẩy quảng cáo khi hàng mỏng sẽ đứt hàng.
 3. **Hàng doanh thu lớn nhưng biên thấp:** túi rác, ống hút ở SPP; bình sữa đặc, phin, bình lắc, máy đánh bọt ở MBMT. Nên giữ để kéo khách, chưa nên dồn tiền quảng cáo.
 
 ## 5. Anh cần sửa hoặc chốt

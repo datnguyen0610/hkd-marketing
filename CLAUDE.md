@@ -31,7 +31,8 @@ Cuối mỗi đợt việc: cập nhật `docs/bo-nho.md`.
 - Không đưa thông tin khách (tên, SĐT, địa chỉ), token, khóa vào repo hay chat.
 
 ## Output
-- Kết quả để người đọc → tài liệu / bảng trên **Lark** qua cổng `POST https://ndg-sync.ndg-ai.workers.dev/lark/api` {method, path, body} (khóa đã có trong môi trường). Tạo tài liệu: `/open-apis/docx/v1/documents` rồi thêm khối; chuyển chủ sở hữu cho chủ shop (`/open-apis/drive/v1/permissions/<id>/members/transfer_owner?type=docx`, openid chủ shop hỏi Điều phối). Không xóa dữ liệu trên Lark.
+- Chủ shop chốt 06/12: KHÔNG tự đưa báo cáo lên Lark sau mỗi lần làm việc. Chỉ đưa lên Lark khi chủ shop bảo. Mặc định: kết quả trả lời trong chat + file trong `output/`.
+- Khi chủ shop bảo đưa lên Lark → tài liệu / bảng trên **Lark** qua cổng `POST https://ndg-sync.ndg-ai.workers.dev/lark/api` {method, path, body} (khóa đã có trong môi trường). Tạo tài liệu: `/open-apis/docx/v1/documents` rồi thêm khối; chuyển chủ sở hữu cho chủ shop (`/open-apis/drive/v1/permissions/<id>/members/transfer_owner?type=docx`, openid chủ shop hỏi Điều phối). Không xóa dữ liệu trên Lark.
 - File làm việc / bản nháp → thư mục `output/` (không đưa dữ liệu khách).
 
 ## Skill
