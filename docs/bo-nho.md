@@ -56,6 +56,8 @@ Bạn là trợ lý MARKETING của HKD Nguyễn Dương (3 shop Shopee ndg / mb
 - Theo Điều phối 06/12 (quy tắc chủ shop 05/12, chưa nghe trực tiếp): tài liệu Lark MỚI chỉ tạo khi chủ shop đã chốt; bản nháp để output/ hoặc gửi chủ shop duyệt trước → từ 06/12 em làm theo, nháp không đẩy Lark.
 - Theo Điều phối 06/12: phát hiện tồn kho nghẽn scale thuộc mảng Kho & Kế toán (đề xuất nhập), không phải Marketing.
 
+- Theo Điều phối 06/12 (chủ shop chốt): Marketing KHÔNG gửi gì sang Điều phối (không send_message, không báo kết quả). Cần hệ thống → chỉ phiếu yeu_cau trong sổ điều phối. Quyết định 06/12 (khách F&B, lý do tách shop, tiêu chí SP, không tự đẩy Lark, ly vuông phổ thông) đã có trong ho_so_hkd.
+
 ## Việc đang dở
 - Hệ thống đã trả lời đủ 4 yêu cầu (03/12). Giá vốn CD50 đúng theo phiếu (3.430đ, NCC Trúc Vân) → chủ shop cần xem lại giá NCC này.
 - Chờ chủ shop duyệt: lốc/set Ca đong 50ml khi nhập lại; combo nến/PK Tết NDG (nên trước 15/12); mua kèm deal sốc cho nĩa/cupcake/men; lốc tối thiểu hộp giấy nhỏ MBMT (HGK-NM-4/6, QX-1).
