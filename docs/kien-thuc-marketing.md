@@ -38,7 +38,7 @@ Khách của 3 shop là **người làm nghề F&B**: tiệm bánh, quán đồ 
 - **CAC (chi phí có 1 khách mới) và LTV (lãi 1 khách đem lại trong suốt thời gian mua).**
   - Với hàng tiêu hao mua lặp, có thể chấp nhận lỗ nhẹ ở đơn đầu nếu khách quay lại.
   - Điều kiện: phải có số khách quay lại mới tính được. Hiện chưa có số này (phiếu #14).
-- **Hệ quả:** sản phẩm biên thấp (túi rác 14%, ROAS hòa vốn ~7) gần như không thể chạy quảng cáo có lãi. Sản phẩm biên cao (ca đong không nắp 37%, hòa vốn ~2,7) là chỗ quảng cáo dễ có lãi nhất.
+- **Hệ quả:** sản phẩm biên thấp (túi rác 14%, ROAS hòa vốn ~7) cần ROAS rất cao mới có lãi. Thực tế tháng 11/2026 túi rác vẫn đạt ROAS trực tiếp 12,1, có lãi nhẹ, vì là hàng khách tìm đúng tên, chuyển đổi cao. Vậy biên thấp **không tự động** có nghĩa là không chạy được: phải so ROAS thật với ROAS hòa vốn. Sản phẩm biên cao (ca đong không nắp 37%, hòa vốn ~2,7) là chỗ quảng cáo dễ có lãi nhất.
 
 ## 2. Marketing hiện đại cho bán lẻ trên sàn
 ### 2.1 Hai loại traffic (lượt truy cập)

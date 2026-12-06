@@ -63,7 +63,9 @@ Quy ước:
 | Tô giấy kraft 750/1000ml (SPP) | 37,6 tr | 24,8% | 4,0 | Xưởng và nhà in bán thẳng (750ml 760–960đ/cái). Nhiều shop TikTok tự chạy quảng cáo, video 60–130k view | **B**: đang lên nhưng đua giá. Mạnh khi bán thùng |
 | Nĩa nhựa ăn bánh (NDG) | 12,7 tr | 30,7% | 3,3 | — | Bán kèm hộp mica, không chạy riêng |
 
-**Không chạy quảng cáo** (biên thấp, ROAS hòa vốn 6,8–10):
+> **Đính chính 06/12 (sau khi xem file Shopee Ads tháng 11):** túi rác chạy QC có ROAS trực tiếp 12,1, cao hơn mức hòa vốn 7,1, nên **có lãi nhẹ**. Ống hút ROAS 7,4 ≈ hòa vốn. Xem `output/2026-12-06-lo-trinh-chien-luoc-truyen-thong.md` mục 2. Đoạn dưới là bản cũ.
+
+~~**Không chạy quảng cáo**~~ (biên thấp, ROAS hòa vốn 6,8–10):
 - túi rác, ống hút (SPP);
 - bình sữa đặc, phin, bình lắc, máy đánh bọt (MBMT).
 Giữ để kéo khách. Nếu muốn quảng cáo thì xem lại giá bán hoặc giá nhập trước.
