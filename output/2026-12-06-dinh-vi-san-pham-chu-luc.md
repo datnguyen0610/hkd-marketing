@@ -81,7 +81,7 @@ Cách đọc:
    - NDG: hộp mica 3 chi tiết, cốc nhôm flan/tart, hộp oval XY150G.
    - MBMT: ca đong (có nắp và không nắp), bình nhựa PP đựng nước.
    - SPP: tô giấy kraft. (Ly vuông 700ml đã loại: theo chủ shop, hàng đã phổ thông do UKP sản xuất lớn.)
-2. **Điểm nghẽn để scale là tồn kho, chưa phải quảng cáo.** Nhiều mã chủ lực còn dưới 10 ngày hàng: ca đong 250ml (1,8), cốc nhôm (3–9), hộp kraft E1413 (5–9). Đẩy quảng cáo khi hàng mỏng sẽ đứt hàng.
+2. **[Đính chính theo chủ shop 06/12: tồn kho KHÔNG phải điểm nghẽn, hết mới nhập, NCC giao hôm sau.]** ~~Điểm nghẽn để scale là tồn kho, chưa phải quảng cáo.~~ Nhiều mã chủ lực còn dưới 10 ngày hàng: ca đong 250ml (1,8), cốc nhôm (3–9), hộp kraft E1413 (5–9). Đẩy quảng cáo khi hàng mỏng sẽ đứt hàng.
 3. **Hàng doanh thu lớn nhưng biên thấp:** túi rác, ống hút ở SPP; bình sữa đặc, phin, bình lắc, máy đánh bọt ở MBMT. Nên giữ để kéo khách, chưa nên dồn tiền quảng cáo.
 
 ## 5. Anh cần sửa hoặc chốt

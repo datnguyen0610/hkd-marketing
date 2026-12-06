@@ -8,6 +8,12 @@ Lập 06/12/2026, phiên HKD – Marketing. Làm theo yêu cầu chủ shop 06/1
 
 Kiến thức nền dùng trong báo cáo: `docs/kien-thuc-marketing.md`.
 
+> **Cập nhật 06/12 theo chủ shop (bản này đã sửa theo):**
+> 1. Tạm thời **không mở TikTok Shop**. TikTok chỉ dùng để truyền thông, đẩy khách về Shopee.
+> 2. Định vị khách **theo từng sản phẩm**: sản phẩm nào nhiều hộ gia đình dùng thì hộ gia đình là thị trường của sản phẩm đó (mục 2.1).
+> 3. **Tồn kho không phải điểm nghẽn**: hết mới nhập, nhà cung cấp đặt hôm nay giao ngày mai.
+> 4. Video ở kho chưa chuẩn vì thiếu kịch bản và người edit → kịch bản ở `output/2026-12-06-kich-ban-video-tiktok.md`.
+
 Quy ước:
 - **[SỐ]** = Dữ liệu HKD, 30 ngày 06/11–05/12/2026, lãi gộp sau phí sàn và giá vốn, chưa trừ quảng cáo và carton.
 - **[THỊ TRƯỜNG]** = em tìm trên web, TikTok, Facebook ngày 06/12.
@@ -22,10 +28,10 @@ Quy ước:
 - Chưa làm khảo sát khách. Mẫu khảo sát ở mục 5.
 
 ## 1. Tóm tắt cho anh
-1. **Thứ tự nên đẩy** (lãi, doanh thu, thị trường, hàng sẵn):
-   - Ca đong không nắp (MBMT): biên cao nhất, quảng cáo dễ có lãi nhất, nhưng đang thiếu 250ml.
+1. **Thứ tự nên đẩy** (lãi, doanh thu, thị trường):
+   - Ca đong không nắp (MBMT): biên cao nhất, quảng cáo dễ có lãi nhất.
    - Hộp mica 3 chi tiết (NDG).
-   - Cốc nhôm flan/tart (NDG): thiếu hàng.
+   - Cốc nhôm flan/tart (NDG).
    - Bình nhựa PP (MBMT).
    - Ca đong có nắp (MBMT).
    - Hộp oval XY150G (NDG).
@@ -33,24 +39,24 @@ Quy ước:
 2. **TikTok là nơi các sản phẩm này đang có nhiều nội dung nhất.** Đối thủ bán thẳng qua TikTok Shop.
    - Video nhiều view nhất là video **cho thấy công dụng**: lắp hộp mica, flan trong cốc nhôm, đong siro bằng ca đong.
    - Video chỉ chụp sản phẩm thì view thấp.
-3. **Quyết định lớn anh cần đưa ra:** có mở **TikTok Shop** cho 1–2 shop không.
-   - Nếu chỉ làm video TikTok rồi kéo khách về Shopee thì sẽ rơi nhiều khách dọc đường: TikTok hạn chế link ra ngoài, khách phải tự sang Shopee tìm.
-   - Em không chắc mức rơi bao nhiêu, chỉ biết đối thủ gần như đều bán thẳng trên TikTok Shop.
+3. **Chủ shop chốt: không mở TikTok Shop, TikTok đẩy khách về Shopee.**
+   - Khó khăn: khách phải tự sang Shopee tìm, nên rơi khách dọc đường. Em không chắc mức rơi.
+   - Cách giảm rơi và đo được: mục 4.2.
 4. **Ưu tiên kênh:**
    - **Shopee Ads trước.** Tiền vào ngay, đo được.
    - **TikTok video tự quay + affiliate** thứ hai.
    - **Facebook nhóm nghề** thứ ba.
    - **Google** để sau, vì chưa có website / landing page, và khách sỉ tìm trên Google chưa rõ nhiều hay ít.
-5. **Điểm nghẽn vẫn là tồn kho.** Ca đong 250ml còn 1,8 ngày, cốc nhôm 3–9 ngày (ngày 06/12). Nhập đủ hàng rồi mới đẩy traffic, không thì đứt hàng và bị Shopee hạ hạng bài.
+5. ~~Điểm nghẽn là tồn kho~~ → **Đính chính theo chủ shop 06/12:** tồn kho không phải điểm nghẽn, nhà cung cấp giao hôm sau. Số ngày tồn thấp chỉ phản ánh cách nhập "hết mới nhập", không cản việc đẩy traffic.
 
 ## 2. Nhìn lại sản phẩm key: số của mình + tín hiệu thị trường
 "ROAS hòa vốn" = 1 ÷ biên. Quảng cáo phải đạt ROAS cao hơn mức này mới có lãi (giải thích trong docs/kien-thuc-marketing.md mục 1.3).
 
 | Sản phẩm (shop) | DT 30 ngày [SỐ] | Biên | ROAS hòa vốn | Thị trường [THỊ TRƯỜNG] | Ưu tiên |
 |---|---|---|---|---|---|
-| Ca đong không nắp 50–500ml + phễu (MBMT) | 33,8 tr | **36,9%** | **2,7** | Nhiều người bán TikTok Shop, giá 11–89k; video "combo ca đong" và quán cà phê tự quay 30–60k view | **A**: biên cao nhất. Chờ đủ 250ml |
+| Ca đong không nắp 50–500ml + phễu (MBMT) | 33,8 tr | **36,9%** | **2,7** | Nhiều người bán TikTok Shop, giá 11–89k; video "combo ca đong" và quán cà phê tự quay 30–60k view | **A**: biên cao nhất |
 | Hộp mica 3 chi tiết, 17 size (NDG) | 103,8 tr | 26,6% | 3,8 | Rất đông: 1 bài TikTok Shop 88.928 đã bán giá 50k; Shopee bài 40k+ đã bán. Nhóm FB gọi là "hộp quốc dân" | **A**: DT lớn nhất. Phải khác biệt (đủ size, đế màu, hướng dẫn lắp) |
-| Cốc nhôm flan/tart 125ml có nắp (NDG) | 52,8 tr | 22,3% | 4,5 | Video "cốc nhôm làm bánh" 1,36 triệu view. Có góc dùng cho nồi chiên không dầu, nướng hàu | **A**: đang lên. Chờ hàng |
+| Cốc nhôm flan/tart 125ml có nắp (NDG) | 52,8 tr | 22,3% | 4,5 | Video "cốc nhôm làm bánh" 1,36 triệu view. Có góc dùng cho nồi chiên không dầu, nướng hàu | **A**: đang lên |
 | Bình nhựa PP đựng nước 2,4–5L (MBMT) | 27,6 tr | 23,9% | 4,2 | Đối thủ chủ yếu là bình gia đình (Việt Nhật ~44k trên TikTok Shop, 75k ở web khác). Ít ai nói cho quán | **B+**: hàng sẵn. Góc "bình cho quán" còn trống |
 | Ca đong có nắp 0,5–5L (MBMT) | 27,3 tr | 24,2% | 4,1 | Chung thị trường ca đong | **B+**: đang lên, hàng sẵn |
 | Hộp oval XY150G 450ml (NDG) | 33,4 tr | 22,4% | 4,5 | Nhiều shop: Shopee bán thùng 600; web đồ làm bánh bán lẻ; có shop sỉ ghi "từ 1.200đ/cái" (em chưa chắc cùng loại) | **B**: hàng sẵn, cạnh tranh giá |
@@ -61,6 +67,22 @@ Quy ước:
 - túi rác, ống hút (SPP);
 - bình sữa đặc, phin, bình lắc, máy đánh bọt (MBMT).
 Giữ để kéo khách. Nếu muốn quảng cáo thì xem lại giá bán hoặc giá nhập trước.
+
+### 2.1 Tệp khách theo từng sản phẩm [GIẢ THUYẾT, theo chủ shop 06/12]
+Mỗi sản phẩm có thể có nhiều tệp. Mỗi tệp cần **nội dung riêng, từ khóa riêng, phân loại riêng**.
+
+| Sản phẩm | Tệp 1 (F&B) | Tệp 2 (hộ gia đình / cá nhân) | Lưu ý |
+|---|---|---|---|
+| Hộp mica 3CT | Tiệm bánh, người làm bánh bán online | Người tự làm bánh / gói quà tặng dịp lễ | Tệp 2 mua ít cái, theo mùa (sinh nhật, Tết, 20/11) |
+| Cốc nhôm | Tiệm flan, tart, quán tráng miệng | Nhà có nồi chiên không dầu: nướng bánh, flan, hàu | Video 1,36 triệu view thuộc tệp 2 |
+| Ca đong | Quán đồ uống | Nấu ăn, làm bánh tại nhà, pha sữa | Video cốc đong gia dụng 617k view thuộc tệp 2 |
+| Bình nhựa PP | Quán: ủ trà, nước đường, cold brew | Bình nước tủ lạnh | Tệp 2 có đối thủ thương hiệu (Việt Nhật ~44k). Cần so giá của mình trước khi đánh tệp này |
+| Hộp oval XY150G | Người bán tráng miệng online, tiệm bánh | Ít | Giữ F&B |
+| Tô giấy kraft | Quán ăn mang đi | Ít (tiệc tại nhà) | Giữ F&B |
+
+**Rủi ro khi đánh tệp hộ gia đình:**
+- Khách hộ gia đình mua ít cái, dễ thành **đơn nhỏ < 50k** mà phí sàn ăn lãi (báo cáo đơn nhỏ 02/12: ca đong 50ml biên 9,8%).
+- Phân loại cho tệp này nên là **set vừa** (ví dụ set 20–50 cốc nhôm, bộ 3–5 ca đong), không bán lẻ 1 cái.
 
 ## 3. Research từng sản phẩm [THỊ TRƯỜNG]
 ### 3.1 Hộp mica 3 chi tiết (NDG)
@@ -91,7 +113,7 @@ Giữ để kéo khách. Nếu muốn quảng cáo thì xem lại giá bán ho�
   - Combo cốc nhôm nướng hàu, nướng bằng nồi chiên không dầu: nhiều video, view thấp.
 - **Đọc ra [GIẢ THUYẾT]:**
   - Cầu lớn nằm ở **video công thức** (flan, flan gato, tart trứng) và nồi chiên không dầu.
-  - Góc nồi chiên không dầu là **khách hộ gia đình**, khác tệp F&B anh đã chốt. Có mở sang tệp này không là anh quyết.
+  - Góc nồi chiên không dầu là **khách hộ gia đình**. Theo chủ shop 06/12: hộ gia đình là một thị trường riêng của sản phẩm này (mục 2.1).
 - **Giá:** trang FB của NDG đang để 125ml 1.800đ/cái, 100 cái 170k; 200ml 100 cái 220k.
 - **Hướng nội dung:**
   - Video "1 mẻ flan 100 cốc cho tiệm": đổ, hấp, đậy nắp, xếp tủ.
@@ -149,21 +171,24 @@ Giữ để kéo khách. Nếu muốn quảng cáo thì xem lại giá bán ho�
 ### 4.1 Shopee (kênh chính, tiền vào ngay)
 - **Quảng cáo tìm kiếm cho 7 sản phẩm ở mục 2.**
   - Mục tiêu ROAS ≥ 1,5 lần ROAS hòa vốn. Ví dụ: ca đong không nắp ≥ 4; hộp mica ≥ 5,6.
-  - Chỉ bật khi tồn ≥ 15 ngày.
 - **Từ khóa:** dùng bộ từ khóa ở mục 3, gồm cả từ viết sai ("hộp mika").
 - **Ảnh bài:** thêm ảnh bảng chọn size, ảnh dùng thật trong tiệm hoặc quán, ảnh bảng giá bậc số lượng.
 - **Video bài (Shopee Video):** dùng lại video quay cho TikTok.
 - **Mua kèm:** hộp mica + nĩa; ca đong + phễu; tô giấy + muỗng.
 
 ### 4.2 TikTok (kênh tạo nhu cầu)
-- **Bước 1, tự quay:** mỗi shop 3 video/tuần, 15–30 giây, theo các hướng nội dung ở mục 3.
+- **Mục đích:** truyền thông, đẩy khách về Shopee (không mở TikTok Shop, theo chủ shop 06/12).
+- **Cách đưa khách về Shopee và đo** [GIẢ THUYẾT, em không chắc quy định TikTok hiện hành]:
+  - Link shop Shopee ở phần tiểu sử (bio). Theo hiểu biết của em, tài khoản doanh nghiệp được gắn link web; tài khoản cá nhân cần đủ số người theo dõi. Anh kiểm lại khi cài.
+  - Trong video nói / ghi **tên shop để tìm trên Shopee** + **mã voucher riêng cho TikTok** (anh tạo mã voucher shop trên Shopee). Đếm số lần dùng mã = số đơn từ TikTok.
+  - Nên **tránh logo và chữ "Shopee" to trên video**. Có nhiều người bán chia sẻ rằng TikTok giảm phân phối video kéo khách sang sàn khác. Em chưa kiểm chứng được.
+  - Ghim bình luận: "tìm [tên shop] trên sàn cam".
+- **Bước 1, tự quay:** mỗi shop 3 video/tuần, 15–30 giây, theo kịch bản ở `output/2026-12-06-kich-ban-video-tiktok.md`.
   - Quay ngay ở kho, không cần studio. Đối thủ 60–130k view cũng quay kiểu này.
 - **Bước 2, affiliate:**
-  - Có TikTok Shop thì mở chương trình affiliate cho creator pha chế và làm bánh.
-  - Chưa có thì dùng Shopee Affiliate cho creator gắn link Shopee.
+  - Dùng **Shopee Affiliate**: creator TikTok làm video, gắn link Shopee ở bio của họ, ăn hoa hồng theo đơn.
   - Hoa hồng phải nhỏ hơn (biên − 10 điểm). Ví dụ ca đong không nắp ≤ 25%, hộp mica ≤ 15%.
 - **Bước 3, quảng cáo TikTok:** chỉ chạy cho video đã có view tự nhiên tốt (Spark Ads, tức đẩy video có sẵn), không làm video riêng để quảng cáo.
-- **Cần anh quyết:** mở TikTok Shop hay không (mục 1.3).
 
 ### 4.3 Facebook (nhóm nghề, khách sỉ, khách quay lại)
 - Tham gia nhóm làm bánh, nhóm chủ quán trà sữa / cà phê.
@@ -196,7 +221,7 @@ Nguồn ghi rõ. Case study của TikTok là **họ tự công bố**, số ch�
 
 | # | Ai / cách làm | Kết quả họ công bố / thấy được | Áp vào shop mình [GIẢ THUYẾT] |
 |---|---|---|---|
-| 1 | Ba Thức Food (VN): LIVE Shopping Ads trên TikTok, video tự quay + thẻ sản phẩm | ROAS 23,7 lần (case study TikTok for Business) | Livestream đóng hàng / báo giá sỉ tại kho, gắn sản phẩm. Thử sau khi có TikTok Shop |
+| 1 | Ba Thức Food (VN): LIVE Shopping Ads trên TikTok, video tự quay + thẻ sản phẩm | ROAS 23,7 lần (case study TikTok for Business) | Chưa áp được (cần TikTok Shop). Có thể thử Shopee Live: livestream đóng hàng, báo giá sỉ tại kho |
 | 2 | CM Foods: quảng cáo đặt trước + TikTok Shop | Tỷ lệ chuyển đổi > 12,5% (TikTok for Business) | Mùa cao điểm (Tết) đẩy video sẵn có bằng quảng cáo |
 | 3 | The Snax Lab: Shop Ads trên TikTok | Theo case TikTok, em chưa đọc toàn văn | — |
 | 4 | Tiệm bánh tự quay chuyện hộp bánh (619k view) | Thấy được trên TikTok | Xin khách tiệm bánh quay video đóng bánh bằng hộp NDG, đổi voucher |
@@ -208,7 +233,7 @@ Nguồn ghi rõ. Case study của TikTok là **họ tự công bố**, số ch�
 ### Danh sách thử (anh chọn; mỗi lần 1 thay đổi, 7–10 ngày)
 | Thứ tự | Thử | Shop | Đo | Dừng khi |
 |---|---|---|---|---|
-| 1 | Shopee Ads tìm kiếm ca đong không nắp, mục tiêu ROAS ≥ 4 (sau khi nhập đủ 250ml) | MBMT | ROAS, lãi sau QC | ROAS < 2,7 trong 5 ngày |
+| 1 | Shopee Ads tìm kiếm ca đong không nắp, mục tiêu ROAS ≥ 4  | MBMT | ROAS, lãi sau QC | ROAS < 2,7 trong 5 ngày |
 | 2 | Thêm ảnh bảng chọn size + video lắp vào bài hộp mica 3CT | NDG | CVR (tỷ lệ chuyển đổi) bài so với 10 ngày trước | CVR không tăng |
 | 3 | Mua kèm deal sốc: hộp mica + nĩa | NDG | % đơn có nĩa, giá trị đơn trung bình | Không tăng |
 | 4 | 3 video/tuần trên TikTok mỗi shop, theo hướng ở mục 3 | Cả 3 | View, theo dõi, lượt dùng mã voucher TikTok | Sau 4 tuần < 1.000 view/video |
@@ -217,8 +242,8 @@ Nguồn ghi rõ. Case study của TikTok là **họ tự công bố**, số ch�
 | 7 | Đăng nội dung hữu ích vào 3 nhóm FB nghề, mã voucher riêng | NDG, MBMT | Số lần dùng mã | 0 lần sau 2 tuần |
 
 ## 7. Anh cần quyết
-1. Mở TikTok Shop cho shop nào (NDG, MBMT, hay chưa mở)?
-2. Có mở sang tệp **hộ gia đình** cho cốc nhôm (nồi chiên không dầu) không, hay giữ đúng tệp F&B?
-3. Chọn 2–3 thử nghiệm đầu từ danh sách mục 6.
-4. Ai quay video ở kho (nhân sự kho hay thuê)?
-5. Khảo sát khách: duyệt mẫu câu hỏi và cách phát ở mục 5.
+Đã chốt 06/12: không mở TikTok Shop; định vị tệp khách theo từng sản phẩm; tồn kho không phải điểm nghẽn.
+Còn chờ anh:
+1. Chọn 2–3 thử nghiệm đầu từ danh sách mục 6.
+2. Duyệt kịch bản video và cách quay / edit (`output/2026-12-06-kich-ban-video-tiktok.md`).
+3. Khảo sát khách: duyệt mẫu câu hỏi và cách phát ở mục 5.
