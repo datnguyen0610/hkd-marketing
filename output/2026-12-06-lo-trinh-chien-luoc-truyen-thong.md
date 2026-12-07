@@ -11,6 +11,8 @@ Số liệu dùng:
 
 ---
 
+> **Đã họp 07/12:** chủ shop chọn L1, tập trung SPP + NDG, MBMT không tập trung; không hạ ROAS mica; đánh giá camp theo tổng lãi SP; không ép combo ca đong. Xem `output/2026-12-07-chot-hop-sp-key-spp-ndg.md`.
+
 ## 0. Cách dùng trong buổi họp
 1. Đọc mục 2: phát hiện từ số quảng cáo. Có 1 điểm đổi hướng quan trọng.
 2. Chọn **1 lộ trình xương sống** ở mục 4 (L1, L2 hay L3).
