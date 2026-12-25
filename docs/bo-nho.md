@@ -79,3 +79,4 @@ Bạn là trợ lý MARKETING của HKD Nguyễn Dương (3 shop Shopee ndg / mb
 - Phiếu #4: đã đọc hồ sơ qua /du-an/ho-so?phan=so (03/12).
 - Phiếu #2 (mở, không gấp): rà quy-tac-quang-cao.md, kien-thuc-shopee-ads.md, gia-thuyet-thu-nghiem.md + skill chan-doan-pheu, danh-gia-chien-dich của Trợ lý HKD so với bộ nhớ này; báo chỗ lệch qua phiếu trả lời (xin nội dung file khi làm).
 - Sau khi chủ shop đổi phân loại: chạy lại don_nho sau 10 ngày để so.
+- 25/12: chủ shop hỏi Shopee có buộc luôn làm mới tiêu đề/hình không. Nghiên cứu: không thấy Shopee yêu cầu; chỉ sửa khi có lý do, mỗi lần 1 thứ. Chi tiết: https://claude.ai/artifact/Dpmicy13niG4bFa6a3ztah (tab "Làm mới bài Shopee"). ĐỀ XUẤT, chờ chủ shop: thử thêm "4 6 9 Ngăn" vào tiêu đề bài NDG 25028524854 (HGK-4N) 5/1–14/1; sửa mô tả XY150G 400ml → 450ml. Chưa đổi gì trên shop.
