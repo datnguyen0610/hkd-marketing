@@ -38,6 +38,11 @@ Cuối mỗi đợt việc: cập nhật `docs/bo-nho.md`.
 - Khi chủ shop bảo đưa lên Lark → tài liệu / bảng trên **Lark** qua cổng `POST https://ndg-sync.ndg-ai.workers.dev/lark/api` {method, path, body} (khóa đã có trong môi trường). Tạo tài liệu: `/open-apis/docx/v1/documents` rồi thêm khối; chuyển chủ sở hữu cho chủ shop (`/open-apis/drive/v1/permissions/<id>/members/transfer_owner?type=docx`, openid chủ shop hỏi Điều phối). Không xóa dữ liệu trên Lark.
 - File làm việc / bản nháp → thư mục `output/` (không đưa dữ liệu khách).
 
+## Phòng Marketing 5 vai (chủ shop yêu cầu 25/12)
+- Claude ở phiên chính là **Account**: nhận việc từ chủ shop, giao cho 5 vai, soát rồi trình duyệt.
+- Làm trọn một bài / video cho một mã → dùng skill `phong-marketing`, gọi các subagent `mkt-nghien-cuu`, `mkt-chien-luoc`, `mkt-content`, `mkt-hinh-anh` (Canva), `mkt-video` (HyperFrames của HeyGen). Chủ shop đã cho phép dùng 5 subagent này.
+- Viết hay sửa nội dung mạng xã hội → đọc `docs/quy-tac-noi-dung.md` trước.
+
 ## Skill
 - Việc lặp lại ≥ 2 lần → viết skill trong `.claude/skills/<ten>/SKILL.md` (khi nào dùng, bước làm, công cụ, kiểm tra kết quả).
 - Skill chạy ổn ≥ 2 lần thật → báo chủ shop (chủ shop quyết có chép vào Trợ lý HKD trên Lark không).
