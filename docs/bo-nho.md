@@ -79,3 +79,4 @@ Bạn là trợ lý MARKETING của HKD Nguyễn Dương (3 shop Shopee ndg / mb
 - Phiếu #4: đã đọc hồ sơ qua /du-an/ho-so?phan=so (03/12).
 - Phiếu #2 (mở, không gấp): rà quy-tac-quang-cao.md, kien-thuc-shopee-ads.md, gia-thuyet-thu-nghiem.md + skill chan-doan-pheu, danh-gia-chien-dich của Trợ lý HKD so với bộ nhớ này; báo chỗ lệch qua phiếu trả lời (xin nội dung file khi làm).
 - Sau khi chủ shop đổi phân loại: chạy lại don_nho sau 10 ngày để so.
+- 26/12: chủ shop: "Rồi ok thôi bỏ qua shopee đi hãy nghiên cứu để làm cac sản phảm tốt" → output/2026-12-26-chon-san-pham-tot.md (nội bộ). Đề xuất: mica 3CT làm trước ngoài sàn; mica 2 ngăn + vali lót ren cho Valentine, 8/3; XY150G giữ key. CHỜ chủ shop: có đẩy thêm mica ngoài key XY150G không. Vướng giá mica ngoài sàn trên Nhanh đang cao hơn Shopee và web khác. Phiếu #46 (van_hanh) trả lời sau khi chủ shop quyết.
